@@ -74,7 +74,7 @@ INSERT, UPDATE dhe DELETE bëhen veçmas mbi një klient prove, që fshihet në 
 
 | Përdoruesi | Kush e përdor | Privilegjet te `dyqani_oltp` |
 | --- | --- | --- |
-| `app_operator` | API-ja | SELECT, INSERT, UPDATE; DELETE vetëm te `produktet` dhe `klientet` |
+| `app_operator` | API-ja | SELECT, INSERT, UPDATE; DELETE vetëm te `produktet` dhe `klientet`; SELECT te `dyqani_dw` |
 | `app_lexues` | menaxheri, raportet | vetëm SELECT |
 
 Të dy lidhen vetëm nga `localhost`. Shitjet dhe pagesat nuk fshihen nga aplikacioni: shitja bëhet `e_anuluar`, që të ruhet historia.

@@ -29,6 +29,7 @@ CREATE USER 'app_lexues'@'localhost' IDENTIFIED BY 'ndryshoje_lexues';
 GRANT SELECT, INSERT, UPDATE ON dyqani_oltp.* TO 'app_operator'@'localhost';
 GRANT DELETE ON dyqani_oltp.produktet TO 'app_operator'@'localhost';
 GRANT DELETE ON dyqani_oltp.klientet TO 'app_operator'@'localhost';
+GRANT SELECT ON dyqani_dw.* TO 'app_operator'@'localhost';
 
 -- Lexuesi (menaxheri, raportet): vetem lexon.
 GRANT SELECT ON dyqani_oltp.* TO 'app_lexues'@'localhost';
@@ -37,7 +38,7 @@ GRANT SELECT ON dyqani_oltp.* TO 'app_lexues'@'localhost';
 -- 3. Kontrolli i privilegjeve
 -- ---------------------------------------------------------------------------
 
--- Pritet: 4 rreshta (USAGE, SELECT/INSERT/UPDATE dhe dy DELETE).
+-- Pritet: 5 rreshta (USAGE, SELECT/INSERT/UPDATE, SELECT te dyqani_dw dhe dy DELETE).
 SHOW GRANTS FOR 'app_operator'@'localhost';
 
 -- Pritet: 2 rreshta (USAGE dhe SELECT).
