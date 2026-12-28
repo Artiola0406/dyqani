@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dyqani — Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <h1>Dyqani Dashboard</h1>
+      <div class="filters">
+        <input id="dataNga" type="date" />
+        <input id="dataDeri" type="date" />
+        <input id="degaId" type="number" min="1" placeholder="ID e deges" />
+        <button id="btnFiltro">Filtro</button>
+      </div>
+    </header>
+    <section class="kpis">
+      <article class="card"><span>Nr. shitjesh</span><strong id="kpiShitje">-</strong></article>
+      <article class="card"><span>Te ardhura</span><strong id="kpiTeArdhura">-</strong></article>
+      <article class="card"><span>Mesatarja e shportes</span><strong id="kpiMesatare">-</strong></article>
+      <article class="card"><span>Kliente aktive</span><strong id="kpiKliente">-</strong></article>
+    </section>
+    <section class="grid">
+      <div class="card"><canvas id="chartDay"></canvas></div>
+      <div class="card"><canvas id="chartBranch"></canvas></div>
+      <div class="card"><canvas id="chartProducts"></canvas></div>
+      <div class="card"><canvas id="chartCategory"></canvas></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
