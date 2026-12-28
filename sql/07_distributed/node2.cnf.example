@@ -1,0 +1,10 @@
+[mysqld]
+port=3307
+server_id=2
+basedir=C:/xampp/mysql
+datadir=C:/mariadb_node2/data
+tmpdir=C:/mariadb_node2/tmp
+socket=mysql3307
+log-bin=mysql-bin-node2
+binlog_format=ROW
+relay-log=relay-bin-node2
