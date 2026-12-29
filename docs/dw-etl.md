@@ -22,7 +22,7 @@ Masat: sasia, të ardhurat, zbritja, marzhi.
         dim_dega          dim_klienti
 ```
 
-[Foto e diagramit nga databaza: docs/foto/...]
+![Star Schema](foto/star-schema.png)
 
 ## 4. Dallimi me Snowflake
 Në Star Schema çdo dimension është një tabelë e vetme, p.sh. kategoria ruhet brenda `dim_produkti`. Në Snowflake dimensionet normalizohen në disa tabela, p.sh. kategoria bëhet tabelë më vete. Star ka më pak JOIN dhe pyetje më të thjeshta, Snowflake ka më pak përsëritje të të dhënave.
